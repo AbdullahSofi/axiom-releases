@@ -15,11 +15,10 @@ private.
 1. [Install Axiom](#install-axiom)
 2. [First launch](#first-launch)
 3. [Updates](#updates)
-4. [Browser extension](#browser-extension)
-5. [What Axiom can do](#what-axiom-can-do)
-6. [Privacy](#privacy)
-7. [Files in each release](#files-in-each-release)
-8. [System requirements](#system-requirements)
+4. [What Axiom can do](#what-axiom-can-do)
+5. [Privacy](#privacy)
+6. [Files in each release](#files-in-each-release)
+7. [System requirements](#system-requirements)
 
 ## Install Axiom
 
@@ -42,6 +41,7 @@ models you want, and nothing downloads until you choose.
 | **Writing model, Standard** | Paraphrase, Summarize, Translate, Humanize, Tone and more | about 1.0 GB |
 | **Writing model, Better writing** | The same tools, better results | about 2.0 GB |
 | **Writing model, Best quality** | The same tools, best results, slower | about 2.3 GB |
+| **Writing model, Best translation** | The same tools; the strongest at translation | about 2.5 GB |
 
 Axiom reads your PC's memory and marks the largest writing model that fits. You can change
 models later in **Settings > AI & Models**. No graphics card is needed.
@@ -54,20 +54,6 @@ matches the key built into Axiom.
 
 Using version 0.1.3 or older? Those versions look for updates in an old place and will not
 find new ones. Install the latest version once by hand; after that, updates are automatic.
-
-## Browser extension
-
-The extension adds Axiom to text boxes on web pages in Chrome and Edge. It uses the models
-of the Axiom app, so keep the app open while you use it.
-
-1. Download `axiom-extension.zip` from the latest release and unzip it into a folder you
-   will keep.
-2. Open `chrome://extensions` in Chrome, or `edge://extensions` in Edge.
-3. Turn on **Developer mode**.
-4. Click **Load unpacked** and choose the unzipped folder.
-
-The extension never reads password or card fields. The first time you use it on a website,
-the browser asks you to allow that site.
 
 ## What Axiom can do
 
@@ -105,7 +91,6 @@ click it to see the fixes. Press `Ctrl+Shift+A` to open Axiom from anywhere.
 | File | What it is |
 |---|---|
 | `Axiom_<version>_x64-setup.exe` | The Windows installer. This is the one you need. |
-| `axiom-extension.zip` | The browser extension for Chrome and Edge. |
 | `Axiom_<version>_x64-setup.exe.sig` | Signature the in-app updater checks. You do not need it. |
 | `latest.json` | Tells installed copies that an update exists. You do not need it. |
 

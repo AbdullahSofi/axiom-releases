@@ -41,7 +41,8 @@ models you want, and nothing downloads until you choose.
 | **Writing model, Standard** | Paraphrase, Summarize, Translate, Humanize, Tone and more | about 1.0 GB |
 | **Writing model, Better writing** | The same tools, better results | about 2.0 GB |
 | **Writing model, Best quality** | The same tools, best results, slower | about 2.3 GB |
-| **Writing model, Best translation** | The same tools; the strongest at translation | about 2.5 GB |
+| **Writing model, Best translation** | The same tools; strong at translation | about 2.5 GB |
+| **Writing model, Best multilingual** | The same tools; the strongest at translation, Arabic and other languages | about 4.7 GB |
 
 Axiom reads your PC's memory and marks the largest writing model that fits. You can change
 models later in **Settings > AI & Models**. No graphics card is needed.
@@ -83,8 +84,9 @@ click it to see the fixes. Press `Ctrl+Shift+A` to open Axiom from anywhere.
 - Grammar checks and every writing tool run on your PC. There is no account, no API key and
   no cloud service.
 - Axiom connects to the internet only to download the models you choose, to check for
-  updates (you can turn this off), and to look up a DOI or ISBN when you ask it to.
-- Your settings, dictionary and logs stay on your PC.
+  updates (you can turn this off), to look up a DOI or ISBN when you ask it to, and to
+  download a citation style that does not ship with the app.
+- Your settings, dictionary and citations stay on your PC. Axiom writes no log files.
 
 ## Files in each release
 
@@ -97,5 +99,6 @@ click it to see the fixes. Press `Ctrl+Shift+A` to open Axiom from anywhere.
 ## System requirements
 
 - Windows 10 or 11, 64-bit.
-- About 1.5 GB of free disk space for the smallest models, up to 3 GB for the largest.
+- About 1.6 GB of free disk space for the grammar model and the smallest writing model, up to
+  5.3 GB with the largest.
 - Enough memory for the writing model you pick. Axiom shows which models fit your PC.

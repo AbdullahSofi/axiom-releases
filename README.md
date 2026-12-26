@@ -72,8 +72,9 @@ find new ones. Install the latest version once by hand; after that, updates are 
 | **Compare drafts** | Shows what changed between two versions. |
 | **Citations** | Builds a bibliography in over 10,000 citation styles. |
 
-Axiom works in English and Arabic. Arabic text is shown right to left, and the tools answer
-it in Modern Standard Arabic.
+Axiom checks English and Arabic, and recognizes by itself which one you type, even line by
+line in one text. Other languages are left alone instead of being marked as mistakes. Arabic
+text is shown right to left, and the tools answer it in Modern Standard Arabic.
 
 **Works where you type.** On Windows, a small Axiom icon appears in the text box you are
 typing in, in apps such as Notepad, Word, mail and chat. It counts the problems in that box;

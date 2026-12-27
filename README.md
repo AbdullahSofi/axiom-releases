@@ -35,17 +35,21 @@ digital signature on every update before installing it.
 Axiom ships without AI models, so the installer stays small. On first launch it asks which
 models you want, and nothing downloads until you choose.
 
-| Model | Used for | Size |
-|---|---|---|
-| **Grammar & spelling** | Marking and fixing mistakes | about 0.5 GB |
-| **Writing model, Standard** | Paraphrase, Summarize, Translate, Humanize, Tone and more | about 1.0 GB |
-| **Writing model, Better writing** | The same tools, better results | about 2.0 GB |
-| **Writing model, Best quality** | The same tools, best results, slower | about 2.3 GB |
-| **Writing model, Best translation** | The same tools; strong at translation | about 2.5 GB |
-| **Writing model, Best multilingual** | The same tools; the strongest at translation, Arabic and other languages | about 4.7 GB |
+| Model | Used for | Size | Free memory needed |
+|---|---|---|---|
+| **Grammar & spelling** | Marking and fixing mistakes | about 0.5 GB | about 0.6 GB |
+| **Writing model, Standard** | Paraphrase, Summarize, Translate, Humanize, Tone and more | about 1.0 GB | about 3 GB |
+| **Writing model, Better writing** | The same tools, better results | about 2.0 GB | about 4 GB |
+| **Writing model, Best quality** | The same tools, best results, slower | about 2.3 GB | about 4.5 GB |
+| **Writing model, Best translation** | The same tools; strong at translation | about 2.5 GB | about 4.5 GB |
+| **Writing model, Best multilingual** | The same tools; the strongest at translation, Arabic and other languages | about 4.7 GB | about 7 GB |
 
-Axiom reads your PC's memory and marks the largest writing model that fits. You can change
-models later in **Settings > AI & Models**. No graphics card is needed.
+Axiom reads your PC's memory and marks the largest writing model that leaves enough for your
+other programs. You can change models later in **Settings > AI & Models**. No graphics card is
+needed.
+
+A writing model loads only when enough memory is free; otherwise Axiom tells you how much it
+needs. It leaves memory again after 2 minutes without use.
 
 ## Updates
 
@@ -102,4 +106,5 @@ click it to see the fixes. Press `Ctrl+Shift+A` to open Axiom from anywhere.
 - Windows 10 or 11, 64-bit.
 - About 1.6 GB of free disk space for the grammar model and the smallest writing model, up to
   5.3 GB with the largest.
-- Enough memory for the writing model you pick. Axiom shows which models fit your PC.
+- Enough free memory for the writing model you pick, as listed under
+  [First launch](#first-launch). Axiom shows which models fit your PC.

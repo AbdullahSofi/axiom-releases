@@ -65,8 +65,8 @@ find new ones. Install the latest version once by hand; after that, updates are 
 | Tool | What it does |
 |---|---|
 | **Grammar & spelling** | Underlines mistakes as you type. Fix one at a time or all at once. |
-| **Paraphrase** | Rewrites text in eight styles, from Formal to Creative. |
-| **Summarize** | A paragraph, bullet points or key ideas, short or detailed. |
+| **Paraphrase** | Rewrites text in nine styles, light or strong, and marks each change so you can undo it. |
+| **Summarize** | Key bullets, a short paragraph or an executive brief, short or detailed. |
 | **Translate** | 14 languages, including Arabic. |
 | **Tone shift** | Formal, Casual, Confident, Friendly, Direct or Diplomatic. |
 | **Humanize** | Makes stiff or AI-sounding text read naturally, keeping every fact. |
@@ -83,6 +83,7 @@ text is shown right to left, and the tools answer it in Modern Standard Arabic.
 **Works where you type.** On Windows, a small Axiom icon appears in the text box you are
 typing in, in apps such as Notepad, Word, mail and chat. It counts the problems in that box;
 click it to see the fixes. Press `Ctrl+Shift+A` to open Axiom from anywhere.
+Both work while Axiom runs, also minimized. Closing the window ends Axiom and frees its memory.
 
 ## Privacy
 

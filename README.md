@@ -2,8 +2,8 @@
 
 **A private writing assistant that runs on your own computer.** Axiom checks grammar and
 spelling, and helps you paraphrase, summarize, translate, change the tone of, and humanize
-your writing. Everything runs on your PC: your text is never sent to a server, and there is
-no account to create.
+your writing. It runs on your PC, and there is no account to create. Only the Plagiarism check
+can send anything: short phrases, to the online sources you tick, when you press Check.
 
 This repository holds Axiom's installers and update files only. The source code is kept
 private.
@@ -43,9 +43,11 @@ models you want, and nothing downloads until you choose.
 | **Writing model, Best quality** | The same tools, best results, slower | about 2.3 GB | about 4.5 GB |
 | **Writing model, Best translation** | The same tools; strong at translation | about 2.5 GB | about 4.5 GB |
 | **Writing model, Best multilingual** | The same tools; the strongest at translation, Arabic and other languages | about 4.7 GB | about 7 GB |
+| **AI detector** (optional) | A better AI-Pattern Check for English | about 0.4 GB | about 2 GB |
+| **Meaning model** (optional) | Finds reworded and translated passages in the Plagiarism check | about 0.1 GB | about 0.3 GB |
 
 Axiom reads your PC's memory and marks the largest writing model that leaves enough for your
-other programs. You can change models later in **Settings > AI & Models**. No graphics card is
+other programs. You can change models later in **Settings > Writing Model**. No graphics card is
 needed.
 
 A writing model loads only when enough memory is free; otherwise Axiom tells you how much it
@@ -69,10 +71,11 @@ find new ones. Install the latest version once by hand; after that, updates are 
 | **Summarize** | Key bullets, a short paragraph or an executive brief, short or detailed. |
 | **Translate** | 14 languages, including Arabic. |
 | **Tone shift** | Formal, Casual, Confident, Friendly, Direct or Diplomatic. |
-| **Humanize** | Makes stiff or AI-sounding text read naturally, keeping every fact. |
+| **Humanize** | Makes stiff or AI-sounding text read naturally, a few sentences at a time, with its facts checked. It can follow samples of your own writing, better the more you add. |
 | **Reader reactions** | Shows how a manager, teacher or client might read your draft. |
 | **Drafting helpers** | Emails, outlines, thesis ideas and short social posts. |
-| **AI-Pattern Check** | Estimates how AI-like a text reads and shows why. |
+| **AI-Pattern Check** | Marks the sentences that read like AI writing and suggests plainer words for them. An estimate, never proof. |
+| **Plagiarism** | Compares your text with your own Word, PDF and text files, Wikipedia, scanned books and free paper databases, and shows the source beside each match. |
 | **Compare drafts** | Shows what changed between two versions. |
 | **Citations** | Builds a bibliography in over 10,000 citation styles. |
 
@@ -81,16 +84,17 @@ line in one text. Other languages are left alone instead of being marked as mist
 text is shown right to left, and the tools answer it in Modern Standard Arabic.
 
 **Works where you type.** On Windows, a small Axiom icon appears in the text box you are
-typing in, in apps such as Notepad, Word, mail and chat. It counts the problems in that box;
-click it to see the fixes. Press `Ctrl+Shift+A` to open Axiom from anywhere.
+typing in, in apps such as Notepad, Word, mail and chat. It counts the problems in that box
+and highlights the wrong words there; click it to see the fixes. Press `Ctrl+Shift+A` to open Axiom from anywhere.
 Both work while Axiom runs, also minimized. Closing the window ends Axiom and frees its memory.
 
 ## Privacy
 
-- Grammar checks and every writing tool run on your PC. There is no account, no API key and
-  no cloud service.
+- Grammar checks and every writing tool run on your PC. There is no account and no
+  cloud service.
 - Axiom connects to the internet only to download the models you choose, to check for
-  updates (you can turn this off), to look up a DOI or ISBN when you ask it to, and to
+  updates (you can turn this off), to look up a DOI or ISBN when you ask it to, to look
+  for short phrases of your text in the plagiarism sources you tick when you press Check, and to
   download a citation style that does not ship with the app.
 - Your settings, dictionary and citations stay on your PC. Axiom writes no log files.
 

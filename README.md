@@ -55,7 +55,7 @@ needs. It leaves memory again after 2 minutes without use.
 
 ## Updates
 
-Installed copies of Axiom update themselves. Open **Settings > General > Updates** to check
+Installed copies of Axiom update themselves. Open **Settings > Updates & Keys** to check
 now, or let Axiom check quietly when it starts. An update installs only if its signature
 matches the key built into Axiom.
 
